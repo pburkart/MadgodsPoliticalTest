@@ -1,0 +1,709 @@
+{
+  "test_name": "Madgod's Political Test",
+  "description": "100 statements. Answer: Strongly Disagree (-2), Disagree (-1), Neutral (0), Agree (+1), Strongly Agree (+2)",
+  "economic_range": {"min": -10, "max": 10},
+  "social_range": {"min": -10, "max": 10},
+  "scoring_note": "Economic: Left = negative, Right = positive | Social: Libertarian = negative, Authoritarian = positive | Final position = (sum of adjusted values) / 10",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Wealthy individuals and corporations should pay a much higher percentage of taxes.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 2,
+      "text": "Government welfare programs do more harm than good by creating dependency.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 3,
+      "text": "Universal basic income would solve many social problems caused by automation.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 4,
+      "text": "The rich have a moral obligation to give back through much higher taxes.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 5,
+      "text": "Inheritance should be heavily taxed to promote equality of opportunity.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 6,
+      "text": "Welfare recipients should be required to work or train to receive benefits.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 7,
+      "text": "The government should invest heavily in public infrastructure and services.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 8,
+      "text": "Austerity measures are necessary during economic crises to balance budgets.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 9,
+      "text": "National debt is not a major concern if it's used for public investment.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 10,
+      "text": "Balanced budgets should be a constitutional requirement.",
+      "category": "Taxation, Redistribution & Welfare",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 11,
+      "text": "Corporations should be heavily regulated to prevent them from harming the public good.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 12,
+      "text": "The free market, not the government, should determine prices and production.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 13,
+      "text": "Minimum wage laws interfere with the natural functioning of the labor market.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 14,
+      "text": "Banks and financial institutions should be strictly regulated to prevent crises.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 15,
+      "text": "Cryptocurrencies should be largely unregulated by governments.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 16,
+      "text": "Entrepreneurship should be encouraged with low taxes and minimal red tape.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 17,
+      "text": "The state should subsidize key sectors like agriculture and renewable energy.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 18,
+      "text": "Market competition is the best way to drive down prices and improve quality.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 19,
+      "text": "Price controls on essential goods like food and housing are sometimes needed.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 20,
+      "text": "Consumer protection laws should be significantly strengthened.",
+      "category": "Business Regulation & Corporate Power",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 21,
+      "text": "Unions are essential for protecting worker rights against exploitative employers.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 22,
+      "text": "Striking workers should have their demands met more often by law if necessary.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 23,
+      "text": "Worker cooperatives should be promoted over traditional capitalist firms.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 24,
+      "text": "Labor laws should prioritize flexibility for employers over worker protections.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 25,
+      "text": "The gig economy represents freedom and opportunity for workers.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 26,
+      "text": "Profit motive is the primary driver of innovation and efficiency.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 27,
+      "text": "The government should own and control the major means of production.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 28,
+      "text": "Private property is a fundamental right that must be protected at all costs.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 29,
+      "text": "Antitrust laws should be used aggressively against big tech and corporations.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 30,
+      "text": "Strong patent and copyright protections are essential for innovation.",
+      "category": "Labor Rights & Corporate Structure",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 31,
+      "text": "Free trade and open borders for goods and services benefit the economy overall.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 32,
+      "text": "Protectionism is sometimes necessary to save local industries from foreign competition.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 33,
+      "text": "Globalization has lifted more people out of poverty than any other force.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 34,
+      "text": "International institutions like the IMF often do more harm than good to developing nations.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 35,
+      "text": "Foreign investment in the country should be encouraged without restrictions.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 36,
+      "text": "The government has a duty to provide free education at all levels.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 37,
+      "text": "The state should guarantee jobs for all citizens who want them.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 38,
+      "text": "Unemployment benefits should be limited in duration and amount.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 39,
+      "text": "Carbon taxes or similar mechanisms are effective for addressing climate change.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 40,
+      "text": "Environmental regulations often go too far and hurt economic growth.",
+      "category": "Trade, Globalization & Property Rights",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 41,
+      "text": "Healthcare should be a public service funded by taxes rather than a private industry.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 42,
+      "text": "Public services should primarily be delivered through private contractors.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 43,
+      "text": "Socialism has failed wherever it has been fully implemented.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 44,
+      "text": "A mixed economy with significant government involvement is the best approach.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 45,
+      "text": "Billionaires are a sign of a successful and dynamic economic system.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 46,
+      "text": "Central economic planning by government experts is superior to the market.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 47,
+      "text": "Free market solutions are superior to government programs for alleviating poverty.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 48,
+      "text": "The government should implement policies to make housing affordable for all.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": -1
+    },
+    {
+      "id": 49,
+      "text": "Rent control laws distort the housing market and should be avoided.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 50,
+      "text": "Economic inequality is a natural and acceptable outcome of a free society.",
+      "category": "Public Services & Economic Philosophy",
+      "axis": "economic",
+      "direction": 1
+    },
+    {
+      "id": 51,
+      "text": "Individuals should have the absolute right to freedom of speech, even if it offends others.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 52,
+      "text": "The government should restrict speech that could incite hatred or discrimination.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 53,
+      "text": "'Cancel culture' poses a serious threat to free expression.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 54,
+      "text": "Peaceful assembly and protest are fundamental rights that must be protected.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 55,
+      "text": "Disruptive protests should be met with strict law enforcement action.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 56,
+      "text": "Pornography and explicit content should be censored to protect society.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 57,
+      "text": "Education should emphasize national history and cultural heritage positively.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 58,
+      "text": "Identity politics in schools and media divides rather than unites.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 59,
+      "text": "Cultural appropriation should be discouraged through social norms or laws.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 60,
+      "text": "Free cultural exchange between groups should be unrestricted.",
+      "category": "Free Speech & Expression",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 61,
+      "text": "All recreational drugs should be legalized, taxed, and regulated.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 62,
+      "text": "Citizens should have unrestricted access to firearms for self-defense.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 63,
+      "text": "Abortion should be legal without significant restrictions.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 64,
+      "text": "Assisted suicide should be available for terminally ill patients.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 65,
+      "text": "Individuals should have the freedom to enhance themselves with technology as they wish.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 66,
+      "text": "People have the right to pursue personal biological and genetic modifications.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 67,
+      "text": "Parents' rights to raise children according to their beliefs should be paramount.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 68,
+      "text": "The state has a right to regulate personal behaviors for moral reasons.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 69,
+      "text": "Traditional gender roles in society should be encouraged and respected.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 70,
+      "text": "Modern feminism has had a net positive impact on society.",
+      "category": "Personal Autonomy & Lifestyle",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 71,
+      "text": "The death penalty is an appropriate punishment for the worst crimes.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 72,
+      "text": "Police forces need more authority and resources to combat crime effectively.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 73,
+      "text": "The criminal justice system should emphasize rehabilitation over punishment.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 74,
+      "text": "Law enforcement officers deserve strong public support and legal protections.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 75,
+      "text": "Police departments require fundamental reforms or reduced funding in some cases.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 76,
+      "text": "Mandatory national service or military conscription builds character and unity.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 77,
+      "text": "Voting should require some basic test of civic knowledge or literacy.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 78,
+      "text": "Universal suffrage without restrictions is essential for democracy.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 79,
+      "text": "Obedience to authority is an important virtue that society should promote.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 80,
+      "text": "Personal privacy must be prioritized over government security measures.",
+      "category": "Law, Order & Criminal Justice",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 81,
+      "text": "Immigration levels should be reduced to preserve cultural cohesion.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 82,
+      "text": "Open immigration and multiculturalism strengthen a country.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 83,
+      "text": "Supranational organizations like the UN threaten national sovereignty.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 84,
+      "text": "Maintaining a strong national identity is crucial for societal stability.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 85,
+      "text": "We should prioritize global human rights over national interests.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 86,
+      "text": "Increasing military spending is important for national defense.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 87,
+      "text": "Pacifism and non-intervention in foreign conflicts should be the default policy.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 88,
+      "text": "National security justifies mass surveillance programs.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 89,
+      "text": "Government surveillance of communications is justified for national security.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 90,
+      "text": "The military budget should be high to ensure national defense and projection of power.",
+      "category": "Nationalism, Immigration & Foreign Policy",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 91,
+      "text": "Marriage should be defined traditionally as between one man and one woman.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 92,
+      "text": "LGBTQ+ people should have full legal equality including in marriage and adoption.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 93,
+      "text": "Religious values should influence government policies and laws.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 94,
+      "text": "Religion and state must remain completely separate.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 95,
+      "text": "In crises, a strong decisive leader is preferable to democratic debate.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 96,
+      "text": "Citizens should have more direct say through referendums on major issues.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 97,
+      "text": "Authoritative leadership structures can be more effective than pure democracy.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 98,
+      "text": "Political power should be as decentralized as possible to the individual level.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": -1
+    },
+    {
+      "id": 99,
+      "text": "AI and emerging technologies require heavy government oversight and regulation.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    },
+    {
+      "id": 100,
+      "text": "Traditional customs and ways of life deserve state protection from rapid change.",
+      "category": "Culture, Technology & Government Authority",
+      "axis": "social",
+      "direction": 1
+    }
+  ]
+}

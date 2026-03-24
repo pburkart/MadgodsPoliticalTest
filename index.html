@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Madgod's Political Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="site">
+      <header class="site-header">
+        <div class="header-inner">
+          <h1 id="app-name">Madgod's Political Test</h1>
+        </div>
+      </header>
+
+      <section id="big-hero" class="big-hero">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <h2>Discover where you stand on economic and social axes</h2>
+            <p class="lead">
+              Answer 100 short statements to reveal your position on two axes: Economic (Left → Right) and Social (Libertarian → Authoritarian). Your final scores are plotted on an interactive compass so you can compare with others or add custom points. Welcome to Madgod's Political Test.
+            </p>
+            <div class="hero-actions">
+              <button id="start-btn" class="btn primary">Start the Test</button>
+              <button id="goto-create" class="btn ghost">Create Custom Chart</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <!-- Example graph preview -->
+            <svg
+              width="320"
+              height="320"
+              viewBox="0 0 500 500"
+              id="example-graph"
+              aria-hidden="true"
+            >
+              <rect x="0" y="0" width="500" height="500" fill="none" />
+              <g>
+                <rect x="0" y="0" width="250" height="250" fill="rgba(255,60,60,0.55)" />
+                <rect x="250" y="0" width="250" height="250" fill="rgba(60,130,255,0.55)" />
+                <rect x="0" y="250" width="250" height="250" fill="rgba(0,220,120,0.55)" />
+                <rect x="250" y="250" width="250" height="250" fill="rgba(190,80,255,0.55)" />
+                <line x1="0" y1="250" x2="500" y2="250" stroke="rgba(255,255,255,0.12)" />
+                <line x1="250" y1="0" x2="250" y2="500" stroke="rgba(255,255,255,0.12)" />
+                <!-- sample point -->
+                <circle cx="300" cy="160" r="10" fill="#ff2b2b" stroke="#fff" stroke-width="2" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="quiz" class="panel hidden">
+        <div class="panel-inner">
+          <div id="progress" class="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
+          <div id="quiz-category-header"></div>
+          <div id="quiz-overlay" class="quiz-overlay hidden">
+            <span id="quiz-overlay-text"></span>
+          </div>
+          <div id="qbox">
+            <h2 id="q-index">Question 1 / 100</h2>
+            <p id="q-text" class="question-text"></p>
+            <div class="answers">
+              <button class="ans" data-val="-2">Strongly Disagree</button>
+              <button class="ans" data-val="-1">Disagree</button>
+              <button class="ans" data-val="0">Neutral</button>
+              <button class="ans" data-val="1">Agree</button>
+              <button class="ans" data-val="2">Strongly Agree</button>
+            </div>
+            <div class="nav">
+              <button id="prev-btn" class="btn ghost">Previous</button>
+              <button id="next-btn" class="btn">Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="panel hidden">
+        <div class="panel-inner">
+          <h2>Your Results</h2>
+          <div class="scores">
+            <div>
+              <strong>Economic:</strong> <span id="econ-score">0</span>
+            </div>
+            <div>
+              <strong>Social:</strong> <span id="soc-score">0</span>
+            </div>
+          </div>
+          <div id="chart-wrap">
+            <svg id="compass" viewBox="0 0 500 500" width="100%" height="500"></svg>
+          </div>
+          <div class="result-actions">
+            <button id="retake-btn" class="btn ghost">Retake Test</button>
+            <button id="to-create-btn" class="btn">Create Custom Chart</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="create" class="panel hidden">
+        <div class="panel-inner">
+          <h2>Create Custom Chart Points</h2>
+          <form id="custom-form" class="custom-form">
+            <label>
+              Name <input id="pt-name" required />
+            </label>
+            <label>
+              Economic (-10→10)
+              <input id="pt-econ" type="number" min="-10" max="10" value="0" required />
+            </label>
+            <label>
+              Social (-10→10)
+              <input id="pt-soc" type="number" min="-10" max="10" value="0" required />
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Add Point</button>
+              <button type="button" id="clear-points" class="btn ghost">Clear Points</button>
+              <button type="button" id="back-home" class="btn ghost">Home</button>
+            </div>
+          </form>
+
+          <div id="create-chart-wrap">
+            <svg id="create-compass" viewBox="0 0 500 500" width="100%" height="500"></svg>
+          </div>
+
+          <div id="points-list" class="points-list"></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
